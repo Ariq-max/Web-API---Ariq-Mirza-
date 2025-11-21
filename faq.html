@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Modern Tech Theme</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .faq-item {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        .faq-item:hover {
+            border-color: rgba(102, 126, 234, 0.5);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.1);
+        }
+        .faq-item h3 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        .faq-item p {
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Club Portal</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="club-registration.html">Register Club</a></li>
+                <li><a href="member-registration.html">Join Club</a></li>
+                <li><a href="view-report.html">Reports</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faq.html" class="active">FAQ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="form-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item">
+                    <h3>How do I register a new club?</h3>
+                    <p>Click on "Register Club" in the navigation menu, fill in the required details including club name, category, description, and advisor name, then submit the form.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I join multiple clubs?</h3>
+                    <p>Yes! You can join as many clubs as you like by filling out the member registration form for each club you want to join.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What are the different membership types?</h3>
+                    <p>We have three membership types: Regular Member (general membership), Committee Member (helping with club activities), and President (club leader).</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How do I update my information?</h3>
+                    <p>Navigate to the Reports page where you can view all records and use the edit function to update your member information.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Who can register a club?</h3>
+                    <p>Any student or faculty member can propose and register a new club. Make sure you have an advisor assigned before registration.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Is there a limit to club members?</h3>
+                    <p>No, there is no limit to the number of members a club can have. The more, the merrier!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Student Club Portal. Developed by Ariq.</p>
+        </div>
+    </footer>
+</body>
+</html>
